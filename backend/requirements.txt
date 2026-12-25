@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+numpy
+scipy
+shapely
+reportlab
+pydantic

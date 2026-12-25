@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #09090b;
+    color: #f4f4f5;
+  }
+}
+
+.font-serif-editorial {
+  font-family: "Times New Roman", Times, Georgia, serif;
+}
+
+/* Dark monochrome Leaflet controls & popups */
+.leaflet-container {
+  background: #0c0c0e !important;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #111114 !important;
+  color: #f4f4f5 !important;
+  border: 1px solid #27272a;
+  border-radius: 6px !important;
+}
+
+.leaflet-control-zoom a {
+  background-color: #111114 !important;
+  color: #e4e4e7 !important;
+  border-color: #27272a !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: #27272a !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(9, 9, 11, 0.75) !important;
+  color: #71717a !important;
+  font-size: 10px !important;
+}
+
+.leaflet-control-attribution a {
+  color: #a1a1aa !important;
+}
+/* Dark monochrome styling for free OpenStreetMap tiles */
+.leaflet-tile-pane {
+  filter: grayscale(100%) invert(100%) contrast(92%) brightness(92%);
+}
